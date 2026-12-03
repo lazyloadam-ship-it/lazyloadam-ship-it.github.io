@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Table to Clean Excel (.xlsx) – Stop Excel From Breaking Dates, Leading Zeros &amp; Merged Cells</title>
+  <meta name="description" content="1-click native .xlsx export from any HTML or ARIA web table. Stop Excel from breaking dates (01-05), stripping leading zeros, truncating EAN-13 barcodes, or mangling merged cells. 100% offline Chrome extension.">
+  <link rel="canonical" href="https://lazyloadam-ship-it.github.io/table-to-clean-excel/">
+  <link rel="icon" type="image/png" href="/assets/table-to-clean-excel/icon128.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LazyLoad Studio">
+  <meta property="og:url" content="https://lazyloadam-ship-it.github.io/table-to-clean-excel/">
+  <meta property="og:title" content="Table to Clean Excel (.xlsx) – Stop Excel From Breaking Dates, Leading Zeros &amp; Merged Cells">
+  <meta property="og:description" content="100% offline RAM-only HTML &amp; ARIA table exporter to clean native .xlsx. Preserves 01-05 codes, leading zeros, EAN-13 barcodes, EU/US currencies, merged cells, and _URL links.">
+  <meta property="og:image" content="https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/01-before-after-date-shield.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Table to Clean Excel (.xlsx) – Date, Leading-Zero &amp; Merged-Cell Shield">
+  <meta name="twitter:description" content="Export clean native .xlsx spreadsheets from any web or ERP table 100% offline. 100 rows Free + €3.99 one-time Pro.">
+  <meta name="twitter:image" content="https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/01-before-after-date-shield.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "LazyLoad Studio",
+            "item": "https://lazyloadam-ship-it.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Table to Clean Excel (.xlsx)",
+            "item": "https://lazyloadam-ship-it.github.io/table-to-clean-excel/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Table to Clean Excel (.xlsx)",
+        "alternateName": "Table to Clean Excel (.xlsx) – Date & Format Shield",
+        "description": "100% offline RAM-only HTML and ARIA table exporter to clean native .xlsx. Stops Excel from corrupting dates (01-05), leading zeros, 13-digit EAN barcodes, EU/US currencies, and merged cells.",
+        "url": "https://lazyloadam-ship-it.github.io/table-to-clean-excel/",
+        "downloadUrl": "https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe",
+        "installUrl": "https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Chrome, Edge, Brave, Chromium",
+        "softwareVersion": "1.1.0",
+        "image": "https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/icon128.png",
+        "screenshot": [
+          "https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/01-before-after-date-shield.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/02-one-click-export-ui.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/03-multipage-ram-stitcher.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/04-currency-aria-engine.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/table-to-clean-excel/05-zero-trust-offline-security.jpg"
+        ],
+        "featureList": [
+          "Date, Barcode and Leading-Zero Shield locking 01-05 codes, 00482 SKUs, and 13-digit EANs as Excel text",
+          "Pivot-Ready Unmerge and Fill Down with 2D coordinate tracking for complex colspan and rowspan cells",
+          "EU and US multi-locale currency and accounting number parser ready for Excel =SUM() formulas",
+          "Multi-Page RAM Auto-Stitcher with MutationObserver and automatic duplicate header stripping",
+          "Automatic _URL hyperlink column extraction and modern React/Angular ARIA [role=grid] support",
+          "OWASP Formula and DDE injection shield plus hard Manifest V3 connect-src 'none' offline security"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Tier (Up to 100 Rows per Export)",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe"
+          },
+          {
+            "@type": "Offer",
+            "name": "Lifetime Pro (One-Time Payment)",
+            "price": "3.99",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe"
+          }
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "LazyLoad Studio",
+          "url": "https://lazyloadam-ship-it.github.io/",
+          "email": "lazyload.am@gmail.com"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does Excel turn codes like 01-05 into dates and strip leading zeros when I copy-paste a web table?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you paste HTML or open a CSV file in Excel, Excel's automatic type-guessing parser silently converts hyphenated or slashed strings like 01-05 into calendar date serials (05-Jan / 46025), strips leading zeros from ZIP or SKU codes like 00482, and converts 13-digit EAN barcodes into scientific notation (8.59E+12). Table to Clean Excel writes a native binary .xlsx workbook where ambiguous codes, leading-zero identifiers, and long barcodes are explicitly locked as Text ('@') cells before Excel ever opens the file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Pivot-Ready Unmerge and Fill Down handle merged cells?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard copy-paste often shifts columns left underneath rowspan or colspan cells, breaking sorting and Pivot Tables. Table to Clean Excel uses a 2D coordinate matrix engine that tracks every rowspan and colspan boundary accurately, unmerges spanning cells, and fills down parent group values so every row is complete and immediately ready for Excel filters, XLOOKUP, and Pivot Tables."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Table to Clean Excel safe for confidential corporate intranets, ERP portals, and GDPR compliance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Table to Clean Excel is engineered for zero-trust environments. Its Manifest V3 Content Security Policy enforces connect-src 'none', meaning the extension is technically incapable of sending data over the network. All DOM parsing and SheetJS .xlsx generation happen exclusively in volatile browser RAM with zero disk persistence, zero cloud servers, no broad <all_urls> permission, and built-in OWASP formula/DDE injection neutralization."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the Multi-Page RAM Stitcher merge paginated web tables?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Pro mode, start the Multi-Page RAM Stitcher on Page 1 and simply click through Pages 2, 3, and beyond in your web app or ERP portal. A local MutationObserver detects newly rendered rows in volatile RAM, automatically strips repeated <thead> headers, and exports one unified .xlsx workbook — then wipes the RAM buffer immediately upon download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it extract hyperlinks (_URL) and support React or Angular ARIA tables?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Table to Clean Excel extracts underlying href links from table cells into clean companion _URL columns without cluttering your main label columns. It detects both classic HTML <table> elements and modern JavaScript grids built with ARIA roles (role='grid', role='row', role='gridcell') while automatically stripping hidden DOM ballast such as display:none nodes, scripts, SVGs, buttons, and .sr-only text."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in the Free version compared to the €3.99 One-Time Pro upgrade?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Free tier lets you export up to 100 rows per table forever with the full Date/Leading-Zero/EAN-13 Shield, Pivot-Ready Unmerge and Fill Down, EU/US multi-locale currency parsing, _URL link extraction, ARIA grid support, and OWASP formula protection. The €3.99 one-time Lifetime Pro license (no recurring subscription) unlocks unlimited rows per export and the Multi-Page RAM Auto-Stitcher using an offline cryptographic license key."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="LazyLoad Studio logo" width="32" height="32">
+        <span>LazyLoad Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Studio Hub</a>
+        <a href="/printscale/">PrintScale 1:1</a>
+        <a href="/table-to-clean-excel/" aria-current="page">Table to Clean Excel</a>
+        <a href="mailto:lazyload.am@gmail.com">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">LazyLoad Studio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Table to Clean Excel (.xlsx)</span>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <span class="pill">100% Offline RAM-Only &bull; Native .XLSX Shield</span>
+            <div class="hero-title-row">
+              <img class="app-icon" src="/assets/table-to-clean-excel/icon128.png" alt="Table to Clean Excel Chrome extension icon" width="128" height="128" fetchpriority="high">
+              <h1>Stop Excel From Breaking <span class="accent">Dates, Leading Zeros &amp; Merged Cells</span></h1>
+            </div>
+            <p class="lead">
+              Export any HTML or React/Angular ARIA web table into a clean native <code class="inline-code">.xlsx</code> workbook in one click. Preserves <code class="inline-code">01-05</code> catalog codes, ZIP/SKU leading zeros, 13-digit EAN barcodes, EU/US currencies, unmerged Pivot rows, and <code class="inline-code">_URL</code> links — <strong>100% offline in volatile RAM</strong>.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe" target="_blank" rel="noopener">Add to Chrome — Free</a>
+              <a class="btn btn-secondary" href="#fixes">See What It Fixes</a>
+            </div>
+            <div class="trust-strip">
+              <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>100 Rows Free Forever</span>
+              <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>€3.99 One-Time Pro (No Subscription)</span>
+              <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Zero Cloud Uploads (<code class="inline-code">connect-src 'none'</code>)</span>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <div class="video-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/29knByzXb3o"
+                title="Table to Clean Excel (.xlsx) walkthrough — clean native Excel exports from web tables"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="video-caption">
+              <span>Quick demo walkthrough (privacy-enhanced YouTube embed)</span>
+              <span>Chrome &bull; Edge &bull; Brave</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="before-after" aria-labelledby="corruption-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Why Copy-Paste &amp; CSV Fail</span>
+          <h2 id="corruption-heading">What Standard Copy-Paste Destroys vs. Clean Native .XLSX</h2>
+          <p class="section-sub">CSV and clipboard pasting hand raw strings to Excel's aggressive auto-parser. Table to Clean Excel writes explicit binary <code class="inline-code">.xlsx</code> cell types so your data arrives intact on the first open.</p>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Data Field</th>
+                <th scope="col">Original Web Table</th>
+                <th scope="col">Standard Copy-Paste / CSV</th>
+                <th scope="col" class="col-ours">Table to Clean Excel (.xlsx)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Catalog / Size Code</strong></td>
+                <td><code class="inline-code">01-05</code></td>
+                <td><span class="tag-no">&#10005; 05-Jan</span> (Date serial 46025)</td>
+                <td class="col-ours"><span class="tag-yes">&#10003; 01-05</span> (Locked Text <code class="inline-code">'@'</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>ZIP / SKU Code</strong></td>
+                <td><code class="inline-code">00482</code></td>
+                <td><span class="tag-no">&#10005; 482</span> (Leading zeros stripped)</td>
+                <td class="col-ours"><span class="tag-yes">&#10003; 00482</span> (Leading zeros intact)</td>
+              </tr>
+              <tr>
+                <td><strong>EAN-13 Barcode</strong></td>
+                <td><code class="inline-code">8594001234567</code></td>
+                <td><span class="tag-no">&#10005; 8.59E+12</span> (Precision truncated)</td>
+                <td class="col-ours"><span class="tag-yes">&#10003; 8594001234567</span> (Exact string)</td>
+              </tr>
+              <tr>
+                <td><strong>EU / CZ Currency</strong></td>
+                <td><code class="inline-code">1 250,50 Kč</code> / <code class="inline-code">1.250,50 €</code></td>
+                <td><span class="tag-no">&#10005; #VALUE!</span> (<code class="inline-code">=SUM()</code> fails)</td>
+                <td class="col-ours"><span class="tag-yes">&#10003; 1250.50</span> (True Numeric <code class="inline-code">=SUM</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>US / Accounting Negative</strong></td>
+                <td><code class="inline-code">$1,250.50</code> / <code class="inline-code">(450.00)</code></td>
+                <td><span class="tag-no">&#10005; Text string</span> (Broken totals)</td>
+                <td class="col-ours"><span class="tag-yes">&#10003; 1250.50 / -450</span> (True Numeric)</td>
+              </tr>
+              <tr>
+                <td><strong>Malicious / Formula Cell</strong></td>
+                <td><code class="inline-code">=cmd|'/C calc'!A0</code></td>
+                <td><span class="tag-no">&#10005; Executable DDE formula</span></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Neutralized plain text</span> (OWASP Shield)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fixes" aria-labelledby="fixes-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">6 Precision Data Engines</span>
+          <h2 id="fixes-heading">Engineered for Real-World ERP, SaaS &amp; Financial Tables</h2>
+          <p class="section-sub">Every annoying cleanup step analysts repeat ten times a day — solved automatically before the spreadsheet ever hits your Downloads folder.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-highlight">
+            <h3>1. Pivot-Ready Unmerge &amp; Fill Down</h3>
+            <p>Our 2D coordinate matrix engine tracks complex <code class="inline-code">rowspan</code> and <code class="inline-code">colspan</code> blocks cleanly — unmerging grouped headers and filling down parent values so columns never shift left and Pivot Tables work immediately.</p>
+          </article>
+
+          <article class="card">
+            <h3>2. Date, Barcode &amp; Leading-Zero Shield</h3>
+            <p>Explicitly locks date-like codes (<code class="inline-code">01-05</code>, <code class="inline-code">03/10</code>, <code class="inline-code">2026-03</code>), leading-zero IDs (<code class="inline-code">00482</code>), and 13-digit EAN/account numbers as native Excel text (<code class="inline-code">z: '@'</code>) so Excel never silently alters them.</p>
+          </article>
+
+          <article class="card">
+            <h3>3. EU &amp; US Multi-Locale Numbers</h3>
+            <p>Intelligently distinguishes decimal commas (<code class="inline-code">1.250,50 €</code>, <code class="inline-code">1 250,50 Kč</code>) from US thousands commas (<code class="inline-code">$1,250.50</code>) and converts accounting parentheses <code class="inline-code">(450.00)</code> into real signed numbers (<code class="inline-code">-450</code>).</p>
+          </article>
+
+          <article class="card">
+            <h3>4. Multi-Page RAM Auto-Stitcher</h3>
+            <p>Capture paginated tables across Pages 1, 2, 3&hellip; in volatile browser RAM. Our <code class="inline-code">MutationObserver</code> appends new rows automatically, strips duplicate <code class="inline-code">&lt;thead&gt;</code> headers, exports one unified <code class="inline-code">.xlsx</code>, and wipes RAM immediately.</p>
+          </article>
+
+          <article class="card">
+            <h3>5. <code class="inline-code">_URL</code> Extraction &amp; ARIA Grids</h3>
+            <p>Automatically pulls cell hyperlinks into dedicated <code class="inline-code">_URL</code> companion columns, parses modern React/Angular <code class="inline-code">[role="grid"]</code> tables, auto-sizes column widths (<code class="inline-code">!cols</code>), and strips hidden DOM ballast (<code class="inline-code">display:none</code>, <code class="inline-code">&lt;svg&gt;</code>, <code class="inline-code">.sr-only</code>).</p>
+          </article>
+
+          <article class="card card-highlight">
+            <h3>6. Zero-Trust Infosec &amp; OWASP Shield</h3>
+            <p>Hard Manifest V3 <code class="inline-code">connect-src 'none'</code> network blackhole, air-gapped SheetJS Community Edition, zero <code class="inline-code">&lt;all_urls&gt;</code> permission, and automatic OWASP formula/DDE injection neutralization (<code class="inline-code">=</code>, <code class="inline-code">+</code>, <code class="inline-code">-</code>, <code class="inline-code">@</code>, <code class="inline-code">|</code>).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Visual Proof</span>
+          <h2 id="gallery-heading">Inside Table to Clean Excel (.xlsx)</h2>
+          <p class="section-sub">Click any screenshot to inspect full 1280&times;800 detail. Built for daily analysts, accountants, and strict corporate intranets.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-wide">
+            <a href="/assets/table-to-clean-excel/01-before-after-date-shield.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/table-to-clean-excel/01-before-after-date-shield.jpg"
+                alt="Before and after comparison showing standard Excel copy-paste corrupting 01-05, 00482, EAN-13 barcodes, and EU/US currency strings versus Table to Clean Excel outputting exact locked text and numeric .xlsx cells"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>1. Date, Leading-Zero, EAN-13 &amp; Multi-Locale Currency Shield</strong>
+              Locks fragile identifiers as Text (<code class="inline-code">'@'</code>) while converting international currency strings into true numeric Excel cells.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/table-to-clean-excel/02-one-click-export-ui.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/table-to-clean-excel/02-one-click-export-ui.jpg"
+                alt="Table to Clean Excel popup highlighting detected tables on an internal ERP inventory portal with one-click Export Clean .XLSX and Stitch Page buttons"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>2. 1-Click Table Scanner &amp; Visual Highlighter</strong>
+              Instantly lists every HTML and ARIA table on the active tab so you highlight and export the exact table you need.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/table-to-clean-excel/03-multipage-ram-stitcher.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/table-to-clean-excel/03-multipage-ram-stitcher.jpg"
+                alt="Multi-Page RAM Auto-Stitcher merging pages 1, 2, and 3 into one unified 150-row .xlsx workbook while stripping duplicate thead headers and wiping RAM on download"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>3. Multi-Page RAM Auto-Stitcher (Pro)</strong>
+              Click through paginated SaaS or ERP tables while the observer captures new rows, deduplicates headers, and wipes RAM on export.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/table-to-clean-excel/04-currency-aria-engine.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/table-to-clean-excel/04-currency-aria-engine.jpg"
+                alt="Multi-locale currency parser converting US dollars, European euros, Czech korunas, and accounting parentheses alongside ARIA role=grid and 2D colspan/rowspan matrix handling"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>4. Multi-Locale Currencies, ARIA Grids &amp; 2D Colspan/Rowspan Matrix</strong>
+              Built for modern React/Angular dashboards and complex financial reports with nested headers and merged rows.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/table-to-clean-excel/05-zero-trust-offline-security.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/table-to-clean-excel/05-zero-trust-offline-security.jpg"
+                alt="Enterprise Infosec architecture showing Manifest V3 connect-src none CSP network blackhole, OWASP formula and DDE injection shield, volatile RAM-only processing, and minimal permissions"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>5. Zero-Trust Corporate Infosec &amp; Air-Gapped MV3 Architecture</strong>
+              Ready for corporate IT whitelists and GDPR-regulated teams: zero telemetry, zero cloud custody, and OWASP DDE protection.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comparison" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Honest Comparison</span>
+          <h2 id="compare-heading">Offline, One-Time Alternative to Subscription Table Scrapers</h2>
+          <p class="section-sub">Compare Table to Clean Excel against subscription-based tools like Table Capture and Data Miner when you need clean Excel formatting without recurring fees or cloud data exposure.</p>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col" class="col-ours">Table to Clean Excel (.xlsx)</th>
+                <th scope="col">Table Capture</th>
+                <th scope="col">Data Miner</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Pricing Model</strong></td>
+                <td class="col-ours"><span class="tag-yes">100 Rows Free Forever</span><br><strong>€3.99 One-Time Pro</strong> (zero subscription)</td>
+                <td><span class="tag-no">Paid annual subscription</span> for Excel / multi-page Pro</td>
+                <td><span class="tag-no">$19–$200 / month subscription</span> + credit caps</td>
+              </tr>
+              <tr>
+                <td><strong>Browser-Enforced Offline (<code class="inline-code">connect-src 'none'</code>)</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Yes — zero network egress</span></td>
+                <td><span class="tag-warn">Uses cloud account / license sync</span></td>
+                <td><span class="tag-no">&#10005; Cloud recipe servers &amp; login required</span></td>
+              </tr>
+              <tr>
+                <td><strong>Date (<code class="inline-code">01-05</code>), Leading-Zero &amp; EAN-13 Shield</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Built-in native <code class="inline-code">.xlsx</code> text locking</span></td>
+                <td><span class="tag-warn">Basic clipboard / CSV / Sheets export</span></td>
+                <td><span class="tag-warn">CSV / Excel without dedicated format shield</span></td>
+              </tr>
+              <tr>
+                <td><strong>Pivot-Ready Unmerge &amp; Fill Down</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Full 2D colspan/rowspan matrix</span></td>
+                <td><span class="tag-warn">Limited merged-cell handling</span></td>
+                <td><span class="tag-no">&#10005; Requires custom CSS/XPath recipes</span></td>
+              </tr>
+              <tr>
+                <td><strong>EU / US Currency &amp; Accounting <code class="inline-code">(450.00)</code> Parser</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Automatic numeric conversion for <code class="inline-code">=SUM()</code></span></td>
+                <td><span class="tag-no">&#10005; Raw strings</span></td>
+                <td><span class="tag-no">&#10005; Raw strings</span></td>
+              </tr>
+              <tr>
+                <td><strong>Multi-Page Table Stitching</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Volatile RAM Auto-Stitcher</span> (strips duplicate headers)</td>
+                <td><span class="tag-yes">&#10003; Paid tier</span></td>
+                <td><span class="tag-yes">&#10003; Paid tier</span> (recipe setup required)</td>
+              </tr>
+              <tr>
+                <td><strong>OWASP Formula / DDE Injection Neutralizer</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Automatic on every export</span></td>
+                <td><span class="tag-no">&#10005; Not highlighted</span></td>
+                <td><span class="tag-no">&#10005; Not highlighted</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Transparent Pricing</span>
+          <h2 id="pricing-heading">100 Rows Free Forever. €3.99 One-Time for Unlimited Pro.</h2>
+          <p class="section-sub">Test every cleaning shield on your real ERP or SaaS tables free. Upgrade once with an offline cryptographic key if you need unlimited rows or Multi-Page RAM Stitching.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-highlight">
+            <span class="pill">Free Forever</span>
+            <div class="price-tag">€0</div>
+            <div class="price-sub">Up to 100 rows per table export &bull; No account needed</div>
+            <ul class="check-list">
+              <li>Full Date (<code class="inline-code">01-05</code>), Leading-Zero &amp; EAN-13 Barcode Shield</li>
+              <li>Pivot-Ready Unmerge &amp; Fill Down (2D colspan/rowspan matrix)</li>
+              <li>EU / US Currency &amp; Accounting <code class="inline-code">(450.00)</code> numeric parser</li>
+              <li>Automatic <code class="inline-code">_URL</code> hyperlink extraction &amp; ARIA <code class="inline-code">[role="grid"]</code> support</li>
+              <li>OWASP Formula / DDE Injection Shield &amp; <code class="inline-code">connect-src 'none'</code></li>
+            </ul>
+            <div class="product-actions" style="margin-top:22px;">
+              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe" target="_blank" rel="noopener">Install Free from Chrome Web Store</a>
+            </div>
+          </article>
+
+          <article class="card card-pro">
+            <span class="pill pill-amber">Lifetime Pro</span>
+            <div class="price-tag">€3.99</div>
+            <div class="price-sub">One-time payment &bull; Zero monthly or annual fees</div>
+            <ul class="check-list">
+              <li>Everything in Free Forever</li>
+              <li><strong>Unlimited rows</strong> per native <code class="inline-code">.xlsx</code> workbook export</li>
+              <li><strong>Multi-Page RAM Auto-Stitcher</strong> with duplicate header removal</li>
+              <li>Instant RAM wipe immediately after local Blob download</li>
+              <li>100% offline cryptographic license key (no phone-home servers)</li>
+            </ul>
+            <div class="product-actions" style="margin-top:22px;">
+              <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe" target="_blank" rel="noopener">Start Free &amp; Unlock Pro Anytime</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Frequently Asked Questions</span>
+          <h2 id="faq-heading">Clean Excel Export &amp; Security FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Why does Excel turn codes like "01-05" into dates and strip leading zeros when I copy-paste a web table?</summary>
+            <div class="faq-answer">
+              <p>When you paste HTML or open a CSV in Excel, Excel's type-guessing parser silently turns hyphenated or slashed strings like <code class="inline-code">01-05</code> into calendar dates (<code class="inline-code">05-Jan</code> / serial 46025), deletes leading zeros from ZIP or SKU codes (<code class="inline-code">00482</code> &rarr; <code class="inline-code">482</code>), and rounds 13-digit EAN barcodes into scientific notation (<code class="inline-code">8.59E+12</code>).</p>
+              <p>Table to Clean Excel generates a real binary <code class="inline-code">.xlsx</code> file where fragile codes, leading-zero strings, and long barcodes are explicitly locked as Text (<code class="inline-code">'@'</code>) cells before Excel ever opens the sheet.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does Pivot-Ready Unmerge &amp; Fill Down handle merged cells?</summary>
+            <div class="faq-answer">
+              <p>Standard copy-paste often shifts columns left underneath <code class="inline-code">rowspan</code> or <code class="inline-code">colspan</code> cells, breaking sorting and Pivot Tables. Table to Clean Excel uses a 2D coordinate matrix engine that tracks every spanning cell boundary, unmerges merged regions cleanly, and fills down parent group labels so every row is immediately ready for Excel filters, XLOOKUP, and Pivot Tables.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is Table to Clean Excel safe for confidential corporate intranets, ERP portals, and GDPR compliance?</summary>
+            <div class="faq-answer">
+              <p>Yes. Its Manifest V3 Content Security Policy enforces <code class="inline-code">connect-src 'none'</code>, making outbound network transmission technically impossible. All DOM parsing and SheetJS <code class="inline-code">.xlsx</code> generation happen strictly in volatile browser RAM with zero disk persistence, zero cloud servers, no broad <code class="inline-code">&lt;all_urls&gt;</code> host permissions, and automatic OWASP formula/DDE injection neutralization.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does the Multi-Page RAM Stitcher merge paginated web tables?</summary>
+            <div class="faq-answer">
+              <p>In Pro mode, enable the Multi-Page RAM Stitcher on Page 1 and click through Pages 2, 3, and beyond. A local <code class="inline-code">MutationObserver</code> captures newly rendered rows into volatile RAM, automatically strips duplicate <code class="inline-code">&lt;thead&gt;</code> headers, exports one unified <code class="inline-code">.xlsx</code> file, and wipes the RAM buffer immediately after download.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does it extract hyperlinks (_URL) and support React or Angular ARIA tables?</summary>
+            <div class="faq-answer">
+              <p>Yes. Underlying <code class="inline-code">href</code> links are automatically extracted into clean companion <code class="inline-code">_URL</code> columns alongside readable label text. Both standard HTML <code class="inline-code">&lt;table&gt;</code> markup and modern JavaScript ARIA grids (<code class="inline-code">role="grid"</code>, <code class="inline-code">role="row"</code>, <code class="inline-code">role="gridcell"</code>) are supported, while hidden DOM ballast (<code class="inline-code">display:none</code>, <code class="inline-code">&lt;script&gt;</code>, <code class="inline-code">&lt;svg&gt;</code>, <code class="inline-code">&lt;button&gt;</code>, <code class="inline-code">.sr-only</code>) is stripped automatically.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is included in the Free version compared to the €3.99 One-Time Pro upgrade?</summary>
+            <div class="faq-answer">
+              <p>The Free tier exports up to 100 rows per table forever with the complete Date/Leading-Zero/EAN-13 Shield, Pivot-Ready Unmerge &amp; Fill Down, EU/US multi-locale currency parser, <code class="inline-code">_URL</code> extraction, ARIA grid support, and OWASP formula protection. The €3.99 one-time Lifetime Pro license (zero subscription) unlocks unlimited rows per export and the Multi-Page RAM Auto-Stitcher via an offline cryptographic key.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Export Your Next Web Table Without Fixing Broken Dates</h2>
+            <p>Install Table to Clean Excel (.xlsx) free on Chrome — 100 rows free forever, 100% offline RAM-only security.</p>
+          </div>
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe" target="_blank" rel="noopener">Add to Chrome — Free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="/">
+            <img class="brand-mark" src="/assets/favicon.svg" alt="" width="28" height="28">
+            <span>LazyLoad Studio</span>
+          </a>
+          <p style="margin:12px 0 0; max-width:38ch;">100% offline, privacy-first Chrome utilities built without subscriptions or cloud uploads.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>More From LazyLoad Studio</h3>
+          <ul class="footer-links">
+            <li><a href="/">LazyLoad Studio Hub</a></li>
+            <li><a href="/printscale/">PrintScale 1:1 (Exact Real-Size PDF)</a></li>
+            <li><a href="https://chromewebstore.google.com/detail/table-to-clean-excel-xlsx/hmcodjbgbjdfhflmepeaanbgeplcdkbe" target="_blank" rel="noopener">Table to Clean Excel on Chrome Web Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal &amp; Support</h3>
+          <ul class="footer-links">
+            <li><a href="https://lazyloadam-ship-it.github.io/legal/privacy-and-terms.html">Table to Clean Excel Privacy &amp; Terms</a></li>
+            <li><a href="https://lazyloadam-ship-it.github.io/legal/printscale-1-to-1.html">PrintScale 1:1 Privacy &amp; Terms</a></li>
+            <li><a href="mailto:lazyload.am@gmail.com">lazyload.am@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 LazyLoad Studio. All rights reserved.</span>
+        <span>Zero Cookies &bull; Zero Trackers &bull; 100% Static HTML</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

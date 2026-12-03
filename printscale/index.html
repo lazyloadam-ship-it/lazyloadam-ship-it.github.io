@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PrintScale 1:1 – How to Print Any Image at Exact Real Size (mm &amp; Inches)</title>
+  <meta name="description" content="Print photos, blueprints, drill guides, and sewing patterns at exact 1:1 millimeter or inch size. Split large templates across A4/Letter pages. 100% offline Chrome extension.">
+  <link rel="canonical" href="https://lazyloadam-ship-it.github.io/printscale/">
+  <link rel="icon" type="image/png" href="/assets/printscale/icon128.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LazyLoad Studio">
+  <meta property="og:url" content="https://lazyloadam-ship-it.github.io/printscale/">
+  <meta property="og:title" content="PrintScale 1:1 – How to Print Any Image at Exact Real Size (mm &amp; Inches)">
+  <meta property="og:description" content="Print photos, blueprints, drill guides, and sewing patterns at exact 1:1 millimeter or inch size. Split large templates across A4/Letter pages. 100% offline Chrome extension.">
+  <meta property="og:image" content="https://lazyloadam-ship-it.github.io/assets/printscale/01-hero-before-after.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PrintScale 1:1 – Print Any Image at Exact Real Size (mm &amp; Inches)">
+  <meta name="twitter:description" content="Calibrate with a Credit Card (85.6 mm), €1 Coin, or US Quarter and export exact 1:1 single or tiled PDFs 100% offline.">
+  <meta name="twitter:image" content="https://lazyloadam-ship-it.github.io/assets/printscale/01-hero-before-after.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "LazyLoad Studio",
+            "item": "https://lazyloadam-ship-it.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "PrintScale 1:1",
+            "item": "https://lazyloadam-ship-it.github.io/printscale/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "PrintScale 1:1",
+        "alternateName": "PrintScale 1:1 – Print Any Image or Template at Exact Real Size",
+        "description": "Print photos, blueprints, drill guides, and sewing patterns at exact 1:1 millimeter or inch size. Split large templates across A4/Letter pages. 100% offline Chrome extension.",
+        "url": "https://lazyloadam-ship-it.github.io/printscale/",
+        "downloadUrl": "https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb",
+        "installUrl": "https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Chrome, Edge, Brave, Chromium",
+        "softwareVersion": "1.0.0",
+        "image": "https://lazyloadam-ship-it.github.io/assets/printscale/icon128.png",
+        "screenshot": [
+          "https://lazyloadam-ship-it.github.io/assets/printscale/01-hero-before-after.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/printscale/02-calibration-loupe.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/printscale/03-poster-tiling.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/printscale/04-verification-and-profiles.jpg",
+          "https://lazyloadam-ship-it.github.io/assets/printscale/05-offline-privacy-pricing.jpg"
+        ],
+        "featureList": [
+          "2-Point Cyan Ruler with 4x Zoom Crosshair Loupe",
+          "Built-in Credit Card (85.6 mm), 1 Euro Coin (23.25 mm), US Quarter (24.26 mm), and AA Battery (50.5 mm) calibration presets",
+          "Exact 1:1 vector PDF generation in millimeters and inches",
+          "Built-in 20x20 mm physical ruler verification square on every PDF",
+          "Multi-page A4, A3, US Letter, Legal, Tabloid, and Custom poster tiling up to 50 sheets with 5-20 mm glue overlap and alignment crosshairs",
+          "Saved Printer X/Y micro-stretch compensation profiles",
+          "100% offline RAM processing enforced by connect-src 'none' Content Security Policy"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Single-Page 1:1 Tier",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb"
+          },
+          {
+            "@type": "Offer",
+            "name": "Lifetime Pro (One-Time Payment)",
+            "price": "3.99",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb"
+          }
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "LazyLoad Studio",
+          "url": "https://lazyloadam-ship-it.github.io/",
+          "email": "lazyload.am@gmail.com"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does Chrome shrink my print?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By default, Chrome and most browsers apply Fit to Printable Area or Default scaling and assume arbitrary screen DPI (often 96 DPI) rather than true physical dimensions. That commonly shrinks templates by 5% to 15%, making screw holes and templates misaligned. PrintScale 1:1 solves this by computing exact PDF points per millimeter (2.834646 pt/mm) from your 2-point calibration and exporting a 1:1 PDF that you print at 100% Actual Size."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I verify true 1:1 accuracy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every PDF exported by PrintScale 1:1 automatically stamps a crisp vector 20x20 mm (or 1x1 inch) verification square with 5 mm / 1/4 in tick marks. Measure that square on your printed sheet with a physical ruler before cutting or drilling. You can also print the free 1-click 100x100 mm Printer Test Sheet and save permanent X/Y micro-stretch compensation factors in Pro if your printer stretches paper by 0.3% to 0.8%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I print across multiple A4 pages with glue overlap?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When your calibrated template is larger than a single A4 or US Letter sheet, PrintScale 1:1 Pro automatically tiles it across up to 50 pages using single-embed PDF clipping for sharp, lightweight files. Each sheet includes adjustable 5 to 20 mm glue overlap bands, dashed trim guides, page row/column labels, and corner alignment crosshairs (+) so you can trim, align, and tape sheets together to the millimeter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my files uploaded anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. PrintScale 1:1 runs 100% locally inside your browser RAM using a bundled local PDF engine (MIT pdf-lib). Its Manifest V3 Content Security Policy enforces connect-src 'none', making outbound network connections technically impossible. No account, no login, no telemetry, and no browsing history permissions are required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I print in inches (US Letter / Tabloid) as well as millimeters (A4 / A3)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PrintScale 1:1 supports both metric (mm) and imperial (inches) measurements, with quick presets including Credit Card (85.6 mm), 1 Euro Coin (23.25 mm), US Quarter (24.26 mm), AA Battery (50.5 mm), and custom dimensions. Free supports single-page A4 and US Letter PDFs, while Pro adds A3, US Legal, Tabloid, and custom paper sizes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in Free vs. the €3.99 One-Time Pro tier?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Free tier is free forever and includes the 2-point cyan ruler, 4x zoom loupe, all reference presets, crop and 90-degree rotate, EXIF orientation fix, single-page A4/US Letter 1:1 PDFs with the 20x20 mm check box, and the 100x100 mm printer test sheet. The €3.99 one-time Lifetime Pro upgrade (no subscription) unlocks multi-page poster tiling up to 50 sheets, adjustable 5-20 mm glue overlap and crosshairs, A3/Legal/Tabloid/Custom paper sizes, custom safe margins, and saved Printer X/Y calibration profiles."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="LazyLoad Studio logo" width="32" height="32">
+        <span>LazyLoad Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Studio Hub</a>
+        <a href="/printscale/" aria-current="page">PrintScale 1:1</a>
+        <a href="/table-to-clean-excel/">Table to Clean Excel</a>
+        <a href="mailto:lazyload.am@gmail.com">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">LazyLoad Studio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">PrintScale 1:1</span>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <span class="pill">100% Offline &bull; Exact Millimeter &amp; Inch PDF</span>
+            <div class="hero-title-row">
+              <img class="app-icon" src="/assets/printscale/icon128.png" alt="PrintScale 1:1 Chrome extension icon" width="128" height="128" fetchpriority="high">
+              <h1>Print Any Image at <span class="accent">Exact 1:1 Real Size</span></h1>
+            </div>
+            <p class="lead">
+              Stop wasting ink, wood, and templates on shrunken browser prints. Calibrate any photo, blueprint, drill guide, or sewing pattern in 10 seconds using a 2-point ruler and 4&times; zoom loupe — then export a print-ready 1:1 PDF across single or multi-page A4/Letter sheets, <strong>100% offline</strong>.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb" target="_blank" rel="noopener">Add to Chrome — Free</a>
+              <a class="btn btn-secondary" href="#how-to">See 3-Step Guide</a>
+            </div>
+            <div class="trust-strip">
+              <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Free Single-Page 1:1 Forever</span>
+              <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>€3.99 One-Time Pro (No Subscription)</span>
+              <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Zero Uploads (<code class="inline-code">connect-src 'none'</code>)</span>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <div class="video-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/PWX-lMyFC0U"
+                title="PrintScale 1:1 walkthrough — how to print any image at exact 1:1 millimeter or inch size"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="video-caption">
+              <span>60-second walkthrough (privacy-enhanced YouTube embed)</span>
+              <span>Chrome &bull; Edge &bull; Brave</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-to" aria-labelledby="howto-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">10-Second Workflow</span>
+          <h2 id="howto-heading">How to Print Any Image at Exact 1:1 Size in 3 Steps</h2>
+          <p class="section-sub">No Photoshop math, no DPI guesswork, and no cloud uploads. Calibrate directly from a real-world object visible in your photo or from a known blueprint dimension.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num">1</span>
+            <h3>Load Your Photo, Blueprint or Pattern</h3>
+            <p>Drop any JPG, PNG, or WebP from your computer or grab an image right from Chrome. PrintScale automatically fixes smartphone EXIF rotation and lets you rotate 90&deg; or crop tightly to the template area you want to print.</p>
+          </article>
+
+          <article class="card card-highlight">
+            <span class="step-num">2</span>
+            <h3>Snap 2 Points With the 4&times; Loupe</h3>
+            <p>Place Points A and B across any known edge using the high-contrast <strong>4&times; precision crosshair loupe</strong>. Pick an instant physical preset — like a <strong>Credit / ID Card (85.6 mm)</strong>, <strong>€1 Coin (23.25 mm)</strong>, or <strong>US Quarter (24.26 mm)</strong> — or type any custom mm/inch value.</p>
+            <div class="preset-chips" aria-label="Built-in calibration presets">
+              <span class="chip">Credit Card: 85.6 mm</span>
+              <span class="chip">€1 Coin: 23.25 mm</span>
+              <span class="chip">US Quarter: 24.26 mm</span>
+              <span class="chip">AA Battery: 50.5 mm</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="step-num">3</span>
+            <h3>Export 1:1 PDF &amp; Verify With a Ruler</h3>
+            <p>Click <strong>Download 1:1 Print-Ready PDF</strong> (computed at exact <code class="inline-code">2.834646 pt/mm</code>) and print at <em>100% / Actual Size</em>. Measure the built-in <strong>20&times;20 mm verification square</strong> on the sheet before cutting or drilling — zero guesswork.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Visual Proof</span>
+          <h2 id="gallery-heading">Inside PrintScale 1:1</h2>
+          <p class="section-sub">Click any screenshot to inspect the full 1280&times;800 image. Every UI flow runs locally in browser RAM.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-wide">
+            <a href="/assets/printscale/01-hero-before-after.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/printscale/01-hero-before-after.jpg"
+                alt="Before and after print scale comparison: Chrome Fit to Page shrinks an 85.6 mm bracket to 73.4 mm (-14%), while PrintScale 1:1 outputs an exact 215.0 x 140.0 mm drill template with a 20 mm check box"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>1. Before vs. After — Eliminate Browser "Fit to Page" Shrinkage</strong>
+              Standard browser printing quietly shrinks an 85.6 mm part to 73.4 mm (-14%). PrintScale exports a calibrated PDF locked to real physical dimensions.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/printscale/02-calibration-loupe.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/printscale/02-calibration-loupe.jpg"
+                alt="PrintScale 1:1 workspace showing the 2-point cyan ruler with a 4x zoom crosshair loupe snapped to an 85.6 mm credit card reference edge and live calculated output dimensions"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>2. 2-Point Cyan Ruler &amp; 4&times; Precision Loupe</strong>
+              Snap exact pixel edges with instant Credit Card (85.6 mm), €1 Coin, US Quarter, AA Battery, or custom mm/inch presets.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/printscale/03-poster-tiling.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/printscale/03-poster-tiling.jpg"
+                alt="Multi-page 2x2 A4 landscape poster tiling layout showing 4 pages with dashed trim lines, corner alignment crosshairs, and 8 mm glue overlap bands"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>3. Multi-Page 2&times;2 Poster Tiling (Up to 50 Sheets)</strong>
+              Single-embed PDF clipping keeps multi-page A4, Letter, A3, and Tabloid templates lightweight with dashed cut lines, crosshairs (+), and 5–20 mm glue overlap.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/printscale/04-verification-and-profiles.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/printscale/04-verification-and-profiles.jpg"
+                alt="Built-in 20x20 mm vector verification square with 5 mm tick marks alongside saved Printer X/Y calibration profiles compensating 99.5 mm X and 100.2 mm Y stretch"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>4. 20&times;20 mm Verification Square &amp; Printer X/Y Profiles</strong>
+              Verify physical accuracy immediately with a ruler and permanently compensate for 0.3%–0.8% inkjet/laser paper stretch per printer.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a href="/assets/printscale/05-offline-privacy-pricing.jpg" target="_blank" rel="noopener">
+              <img
+                src="/assets/printscale/05-offline-privacy-pricing.jpg"
+                alt="PrintScale 1:1 Manifest V3 connect-src none zero network egress security overview next to €0 Forever single-page tier and €3.99 one-time Lifetime Pro tier"
+                width="1280"
+                height="800"
+                loading="lazy">
+            </a>
+            <figcaption>
+              <strong>5. Hardened Offline Privacy &amp; Honest One-Time Pricing</strong>
+              Zero cloud uploads enforced by <code class="inline-code">connect-src 'none'</code>, Free forever for single-page 1:1, and €3.99 one-time for multi-page Pro.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases" aria-labelledby="usecases-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Built for Makers, Crafters &amp; Engineers</span>
+          <h2 id="usecases-heading">Who Uses PrintScale 1:1?</h2>
+          <p class="section-sub">Anytime a 2 mm print error ruins an expensive sheet of hardwood, leather, filament, or aluminum, PrintScale pays for itself on the very first print.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <h3>Woodworking &amp; Drill Templates</h3>
+            <p>Print 1:1 mounting bracket hole guides, hinge mortise layouts, router templates, and dowel jigs straight onto A4/Letter sheets and spray-mount them directly onto stock.</p>
+          </article>
+
+          <article class="card">
+            <h3>Leathercraft &amp; Sewing Patterns</h3>
+            <p>Tile large bag panels, wallet stitch templates, and garment patterns across multiple sheets with 5–20 mm glue overlap bands and crisp corner crosshairs (+).</p>
+          </article>
+
+          <article class="card">
+            <h3>PCB &amp; 3D-Printing Fit Checks</h3>
+            <p>Drop real physical IC packages, connectors, bolts, or enclosures onto a 1:1 paper test print before waiting 8 hours on a 3D print or ordering a custom PCB batch.</p>
+          </article>
+
+          <article class="card">
+            <h3>RC Planes &amp; Guitar Luthier Blueprints</h3>
+            <p>Scale full-size wing ribs, fuselage formers, pickguards, fretboards, and acoustic bracing plans accurately across multi-sheet poster layouts with printer X/Y stretch correction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comparison" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Honest Comparison</span>
+          <h2 id="compare-heading">Offline Alternative to RapidResizer, PosteRazor &amp; BlockPosters</h2>
+          <p class="section-sub">Most online template resizers either upload your private photos to third-party servers, lock basic tiling behind $49–$79/year subscriptions, or lack reference-object calibration and printer stretch profiles.</p>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col" class="col-ours">PrintScale 1:1</th>
+                <th scope="col">RapidResizer</th>
+                <th scope="col">PosteRazor</th>
+                <th scope="col">BlockPosters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Privacy &amp; File Uploads</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; 100% Offline RAM</span><br>Zero uploads (<code class="inline-code">connect-src 'none'</code>)</td>
+                <td><span class="tag-no">&#10005; Cloud upload required</span></td>
+                <td><span class="tag-yes">&#10003; Offline</span> (legacy desktop install)</td>
+                <td><span class="tag-no">&#10005; Cloud upload required</span></td>
+              </tr>
+              <tr>
+                <td><strong>2-Point Credit Card / Coin Calibration + 4&times; Loupe</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Built-in</span> (85.6 mm card, €1 coin, US quarter, AA battery)</td>
+                <td><span class="tag-warn">Manual width / DPI entry</span></td>
+                <td><span class="tag-no">&#10005; DPI / size numbers only</span></td>
+                <td><span class="tag-no">&#10005; Page count only</span></td>
+              </tr>
+              <tr>
+                <td><strong>Printer X/Y Stretch Compensation Profiles</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Saved per-printer X/Y</span> + free 100&times;100 mm test sheet</td>
+                <td><span class="tag-no">&#10005; None</span></td>
+                <td><span class="tag-no">&#10005; None</span></td>
+                <td><span class="tag-no">&#10005; None</span></td>
+              </tr>
+              <tr>
+                <td><strong>Built-In 20&times;20 mm Verification Square</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Stamped on every PDF</span></td>
+                <td><span class="tag-no">&#10005; No</span></td>
+                <td><span class="tag-no">&#10005; No</span></td>
+                <td><span class="tag-no">&#10005; No</span></td>
+              </tr>
+              <tr>
+                <td><strong>Multi-Page Tiling, Glue Overlap &amp; Crosshairs</strong></td>
+                <td class="col-ours"><span class="tag-yes">&#10003; Up to 50 sheets</span> (5–20 mm overlap + <code class="inline-code">+</code> marks, A4/A3/Letter/Tabloid)</td>
+                <td><span class="tag-yes">&#10003; Yes</span> (paid subscription)</td>
+                <td><span class="tag-warn">Basic overlap</span> (no crosshairs, dated UI)</td>
+                <td><span class="tag-warn">Basic page split</span> (no exact mm ruler)</td>
+              </tr>
+              <tr>
+                <td><strong>Pricing Model</strong></td>
+                <td class="col-ours"><span class="tag-yes">Free Single-Page Forever</span><br><strong>€3.99 One-Time Pro</strong> (zero subscription)</td>
+                <td><span class="tag-no">$49–$79 / year subscription</span></td>
+                <td>Free (unmaintained legacy desktop app)</td>
+                <td>Free (cloud website, ad-supported)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Transparent Pricing</span>
+          <h2 id="pricing-heading">Free Single-Page 1:1 Forever. €3.99 One-Time for Multi-Page Pro.</h2>
+          <p class="section-sub">No subscriptions, no accounts, no ads, and no phone-home DRM. Pro unlocks offline with a cryptographic license key.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-highlight">
+            <span class="pill">Free Forever</span>
+            <div class="price-tag">€0</div>
+            <div class="price-sub">Unlimited single-page 1:1 calibrated PDFs</div>
+            <ul class="check-list">
+              <li>2-Point Cyan Ruler + 4&times; Precision Zoom Loupe</li>
+              <li>Credit Card (85.6 mm), €1 Coin, US Quarter &amp; AA Battery presets</li>
+              <li>Crop, Rotate 90&deg; &amp; automatic EXIF photo orientation fix</li>
+              <li>Single-page A4 &amp; US Letter 1:1 PDFs with 20&times;20 mm check box</li>
+              <li>Free 1-click 100&times;100 mm Printer Accuracy Test Sheet</li>
+              <li>100% offline RAM processing (<code class="inline-code">connect-src 'none'</code>)</li>
+            </ul>
+            <div class="product-actions" style="margin-top:22px;">
+              <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb" target="_blank" rel="noopener">Install Free from Chrome Web Store</a>
+            </div>
+          </article>
+
+          <article class="card card-pro">
+            <span class="pill pill-amber">Lifetime Pro</span>
+            <div class="price-tag">€3.99</div>
+            <div class="price-sub">One-time payment &bull; Zero recurring subscription</div>
+            <ul class="check-list">
+              <li>Everything in Free Forever</li>
+              <li>Split large blueprints &amp; patterns up to <strong>50 tiled sheets</strong></li>
+              <li>Adjustable <strong>5–20 mm glue overlap</strong>, dashed trim lines &amp; crosshairs (+)</li>
+              <li><strong>A3, US Legal, Tabloid &amp; Custom</strong> paper sizes</li>
+              <li>Custom safe margins &amp; clean corner PDF option</li>
+              <li>Saved <strong>Printer X/Y Calibration Profiles</strong> in local browser storage</li>
+            </ul>
+            <div class="product-actions" style="margin-top:22px;">
+              <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb" target="_blank" rel="noopener">Start Free &amp; Upgrade Inside Extension</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Frequently Asked Questions</span>
+          <h2 id="faq-heading">1:1 Printing &amp; Accuracy FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Why does Chrome shrink my print?</summary>
+            <div class="faq-answer">
+              <p>By default, Chrome and most browsers apply <em>Fit to Printable Area</em> or <em>Default</em> scaling and interpret raw images at an arbitrary screen resolution (often 96 DPI) instead of true physical millimeters or inches. That commonly shrinks templates by 5% to 15%, throwing off drill holes and joints.</p>
+              <p>PrintScale 1:1 solves this by calculating exact PDF points per millimeter (<code class="inline-code">2.834646 pt/mm</code>) from your 2-point calibration and exporting a 1:1 PDF that you print at <strong>100% / Actual Size</strong>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I verify true 1:1 accuracy?</summary>
+            <div class="faq-answer">
+              <p>Every PDF exported by PrintScale 1:1 automatically stamps a crisp vector <strong>20&times;20 mm</strong> (or 1&times;1 inch) verification square with 5 mm / 1/4 in tick marks. Measure that square on your printed sheet with a physical ruler before cutting or drilling.</p>
+              <p>You can also print the free 1-click <strong>100&times;100 mm Printer Test Sheet</strong> and save permanent X/Y micro-stretch compensation factors in Pro if your printer mechanically stretches paper by 0.3% to 0.8%.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I print across multiple A4 pages with glue overlap?</summary>
+            <div class="faq-answer">
+              <p>When your calibrated blueprint or sewing pattern exceeds a single A4 or US Letter sheet, PrintScale 1:1 Pro automatically tiles it across up to <strong>50 sheets</strong> using single-embed PDF clipping so files stay lightweight and razor-sharp.</p>
+              <p>Each tile includes adjustable <strong>5–20 mm glue overlap bands</strong>, dashed trim guides, page Row/Column labels, and corner alignment crosshairs (<code class="inline-code">+</code>) so you can trim, align, and tape pages together to the millimeter.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are my files uploaded anywhere?</summary>
+            <div class="faq-answer">
+              <p>No. PrintScale 1:1 runs 100% locally inside your browser RAM using an air-gapped local PDF engine (MIT <code class="inline-code">pdf-lib</code>). Its Manifest V3 Content Security Policy enforces <code class="inline-code">connect-src 'none'</code>, making outbound network traffic technically impossible. No account, no login, no telemetry, and no <code class="inline-code">&lt;all_urls&gt;</code> permission are used.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I print in inches (US Letter / Tabloid) as well as millimeters (A4 / A3)?</summary>
+            <div class="faq-answer">
+              <p>Yes. PrintScale 1:1 supports both metric (mm) and imperial (inches) measurements, with quick presets including Credit Card (85.6 mm), €1 Coin (23.25 mm), US Quarter (24.26 mm), AA Battery (50.5 mm), and custom dimensions. Free supports single-page A4 and US Letter PDFs, while Pro adds A3, US Legal, Tabloid, and custom paper sizes.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is included in Free vs. the €3.99 One-Time Pro tier?</summary>
+            <div class="faq-answer">
+              <p>The Free tier is free forever and includes the 2-point cyan ruler, 4&times; zoom loupe, all reference presets, crop and 90&deg; rotate, EXIF orientation fix, single-page A4/US Letter 1:1 PDFs with the 20&times;20 mm check square, and the 100&times;100 mm printer test sheet. The €3.99 one-time Lifetime Pro upgrade (no subscription) unlocks multi-page poster tiling up to 50 sheets, adjustable 5–20 mm glue overlap and crosshairs, A3/Legal/Tabloid/Custom paper sizes, custom safe margins, and saved Printer X/Y calibration profiles.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Print Exact 1:1 Templates on the First Try?</h2>
+            <p>Install PrintScale 1:1 free from the Chrome Web Store — 100% offline, zero sign-up, ready in 10 seconds.</p>
+          </div>
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb" target="_blank" rel="noopener">Add to Chrome — Free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="/">
+            <img class="brand-mark" src="/assets/favicon.svg" alt="" width="28" height="28">
+            <span>LazyLoad Studio</span>
+          </a>
+          <p style="margin:12px 0 0; max-width:38ch;">100% offline, privacy-first Chrome utilities built without subscriptions or cloud uploads.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>More From LazyLoad Studio</h3>
+          <ul class="footer-links">
+            <li><a href="/">LazyLoad Studio Hub</a></li>
+            <li><a href="/table-to-clean-excel/">Table to Clean Excel (.xlsx)</a></li>
+            <li><a href="https://chromewebstore.google.com/detail/kfjfbdpcikihkhdfkklccfjafiejppdb" target="_blank" rel="noopener">PrintScale 1:1 on Chrome Web Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal &amp; Support</h3>
+          <ul class="footer-links">
+            <li><a href="https://lazyloadam-ship-it.github.io/legal/printscale-1-to-1.html">PrintScale 1:1 Privacy &amp; Terms</a></li>
+            <li><a href="https://lazyloadam-ship-it.github.io/legal/privacy-and-terms.html">Table to Clean Excel Privacy &amp; Terms</a></li>
+            <li><a href="mailto:lazyload.am@gmail.com">lazyload.am@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 LazyLoad Studio. All rights reserved.</span>
+        <span>Zero Cookies &bull; Zero Trackers &bull; 100% Static HTML</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
