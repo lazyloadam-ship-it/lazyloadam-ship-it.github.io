@@ -316,6 +316,18 @@ button:focus-visible {
   transform: translateY(-1px);
 }
 
+.btn-cyan {
+  background: linear-gradient(180deg, #38e0f8 0%, #06b6d4 100%);
+  color: #041e2a;
+  box-shadow: 0 10px 26px -10px rgba(34, 211, 238, 0.65);
+}
+
+.btn-cyan:hover {
+  background: linear-gradient(180deg, #5ce8fc 0%, #22d3ee 100%);
+  color: #041e2a;
+  transform: translateY(-1px);
+}
+
 .btn-secondary {
   background: rgba(15, 23, 42, 0.85);
   color: var(--text);
