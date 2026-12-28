@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="FoldBox 3D parametric box dieline and live 3D folding preview">
+  <defs>
+    <radialGradient id="bgGlowL" cx="18%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080e1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowR" cx="85%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080e1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111c32"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="800" fill="#080e1a"/>
+  <rect width="1280" height="800" fill="url(#bgGlowL)"/>
+  <rect width="1280" height="800" fill="url(#bgGlowR)"/>
+
+  <!-- Header Row -->
+  <g transform="translate(52, 40)">
+    <rect width="46" height="46" rx="11" fill="#0A0C10" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1.5"/>
+    <path d="M23 9L38 16.7V32.3L23 40L8 32.3V16.7L23 9Z" fill="#141820" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M8 16.7L23 24.4L38 16.7M23 24.4V40" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M15.5 12.8L30.5 20.6" stroke="#F3F4F6" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+
+    <text x="60" y="21" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="24" font-weight="800">FoldBox 3D</text>
+    <text x="60" y="40" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">BY LAZYLOAD • 100% OFFLINE WEB &amp; PWA</text>
+  </g>
+
+  <!-- Top Right Badge -->
+  <g transform="translate(822, 46)">
+    <rect width="406" height="36" rx="18" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.48" stroke-width="1.5"/>
+    <text x="203" y="23" text-anchor="middle" fill="#34d399" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="800" letter-spacing="0.8">100% OFFLINE • EXACT 1:1 PRINTABLE PDF</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="640" y="142" text-anchor="middle" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="44" font-weight="850" letter-spacing="-0.8">
+    Parametric Box Dielines. <tspan fill="#fbbf24">Live 3D Fold Preview.</tspan>
+  </text>
+  <text x="640" y="176" text-anchor="middle" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="19" font-weight="500">
+    Generate exact 1:1 craft box templates for A4, A3, US Letter &amp; Tabloid — strictly in browser RAM.
+  </text>
+
+  <!-- LEFT PANEL: 2D Parametric Dieline -->
+  <g transform="translate(52, 208)">
+    <rect width="570" height="482" rx="18" fill="url(#panelBg)" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="1.8"/>
+    <text x="26" y="40" fill="#22d3ee" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="21" font-weight="800">Parametric 2D Craft Dieline</text>
+
+    <rect x="372" y="18" width="172" height="30" rx="8" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="458" y="38" text-anchor="middle" fill="#67e8f9" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="800" letter-spacing="0.6">EXACT 1:1 VECTOR PDF</text>
+
+    <!-- Paper Sheet -->
+    <g transform="translate(26, 62)">
+      <rect width="518" height="356" rx="12" fill="#f8fafc"/>
+      <rect width="518" height="356" rx="12" fill="url(#grid)" opacity="0.22"/>
+      <text x="16" y="24" fill="#0f766e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5" font-weight="700">A4 / A3 / US LETTER / TABLOID • 100% ACTUAL SCALE</text>
+
+      <!-- Unfolded Box Dieline -->
+      <g transform="translate(46, 56)">
+        <!-- Glue Tab Left -->
+        <polygon points="0,84 26,72 26,184 0,172" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.2"/>
+        <!-- Top Tuck Lid -->
+        <path d="M26,72 L26,20 Q26,6 40,6 L142,6 Q156,6 156,20 L156,72" fill="#fef3c7" stroke="#0f172a" stroke-width="2.2"/>
+        <!-- Top Dust Flaps -->
+        <polygon points="156,72 164,34 226,34 234,72" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.2"/>
+        <polygon points="364,72 372,34 422,34 430,72" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.2"/>
+        <!-- Main 4 Panels -->
+        <rect x="26" y="72" width="130" height="112" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+        <rect x="156" y="72" width="78" height="112" fill="#f1f5f9" stroke="#0f172a" stroke-width="2.2"/>
+        <rect x="234" y="72" width="130" height="112" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+        <rect x="364" y="72" width="66" height="112" fill="#f1f5f9" stroke="#0f172a" stroke-width="2.2"/>
+        <!-- Bottom Flaps -->
+        <path d="M26,184 L26,236 Q26,248 38,248 L144,248 Q156,248 156,236 L156,184" fill="#fef3c7" stroke="#0f172a" stroke-width="2.2"/>
+        <polygon points="156,184 164,224 226,224 234,184" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.2"/>
+        <polygon points="364,184 372,224 422,224 430,184" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.2"/>
+
+        <!-- Dashed Fold/Crease Lines (Amber) -->
+        <line x1="26" y1="72" x2="26" y2="184" stroke="#d97706" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <line x1="156" y1="72" x2="156" y2="184" stroke="#d97706" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <line x1="234" y1="72" x2="234" y2="184" stroke="#d97706" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <line x1="364" y1="72" x2="364" y2="184" stroke="#d97706" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <line x1="26" y1="72" x2="430" y2="72" stroke="#d97706" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <line x1="26" y1="184" x2="430" y2="184" stroke="#d97706" stroke-width="2.4" stroke-dasharray="6 4"/>
+
+        <!-- Panel Labels -->
+        <text x="91" y="124" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="13" font-weight="800">FRONT</text>
+        <text x="91" y="143" text-anchor="middle" fill="#475569" font-family="ui-monospace,monospace" font-size="11">W × H mm</text>
+        <text x="195" y="133" text-anchor="middle" fill="#334155" font-family="system-ui,sans-serif" font-size="12" font-weight="700">SIDE</text>
+        <text x="299" y="124" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="13" font-weight="800">BACK</text>
+        <text x="299" y="143" text-anchor="middle" fill="#475569" font-family="ui-monospace,monospace" font-size="11">D × H mm</text>
+      </g>
+
+      <!-- 100 mm / 2 in Scale Check Square -->
+      <g transform="translate(382, 266)">
+        <rect width="120" height="74" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+        <line x1="20" y1="74" x2="20" y2="66" stroke="#0f172a" stroke-width="1.5"/>
+        <line x1="40" y1="74" x2="40" y2="66" stroke="#0f172a" stroke-width="1.5"/>
+        <line x1="60" y1="74" x2="60" y2="62" stroke="#0f172a" stroke-width="1.8"/>
+        <line x1="80" y1="74" x2="80" y2="66" stroke="#0f172a" stroke-width="1.5"/>
+        <line x1="100" y1="74" x2="100" y2="66" stroke="#0f172a" stroke-width="1.5"/>
+        <text x="60" y="28" text-anchor="middle" fill="#0f172a" font-family="ui-monospace,monospace" font-size="11" font-weight="800">SCALE CHECK</text>
+        <text x="60" y="47" text-anchor="middle" fill="#0f766e" font-family="ui-monospace,monospace" font-size="12" font-weight="800">100 mm / 2 in</text>
+      </g>
+
+      <!-- Legend -->
+      <g transform="translate(16, 330)">
+        <line x1="0" y1="4" x2="22" y2="4" stroke="#0f172a" stroke-width="2.4"/>
+        <text x="28" y="8" fill="#334155" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Cut Line</text>
+        <line x1="94" y1="4" x2="118" y2="4" stroke="#d97706" stroke-width="2.4" stroke-dasharray="5 3"/>
+        <text x="124" y="8" fill="#b45309" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Crease / Fold</text>
+      </g>
+    </g>
+
+    <text x="26" y="454" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15" font-weight="600">
+      ✓ Solid cut paths + dashed crease lines + 100 mm / 2 in physical ruler square
+    </text>
+  </g>
+
+  <!-- RIGHT PANEL: Live 3D Folding Preview -->
+  <g transform="translate(658, 208)">
+    <rect width="570" height="482" rx="18" fill="url(#panelBg)" stroke="#10b981" stroke-opacity="0.48" stroke-width="1.8"/>
+    <text x="26" y="40" fill="#34d399" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="21" font-weight="800">Live 3D Folding Preview</text>
+
+    <rect x="380" y="18" width="164" height="30" rx="8" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="462" y="38" text-anchor="middle" fill="#fbbf24" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="800" letter-spacing="0.6">INTERACTIVE 3D VIEW</text>
+
+    <!-- 3D Viewport Canvas -->
+    <g transform="translate(26, 62)">
+      <rect width="518" height="356" rx="12" fill="#091020" stroke="#1e293b" stroke-width="1.5"/>
+      <rect width="518" height="356" rx="12" fill="url(#grid)" opacity="0.5"/>
+
+      <!-- Isometric 3D Box -->
+      <g transform="translate(259, 194)">
+        <!-- Ground Shadow -->
+        <polygon points="0,104 122,42 0,-18 -122,42" fill="#020617" opacity="0.72"/>
+        <!-- Left Face -->
+        <polygon points="-112,-34 0,24 0,106 -112,48" fill="#1e293b" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round"/>
+        <!-- Right Face -->
+        <polygon points="0,24 112,-34 112,48 0,106" fill="#0f172a" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round"/>
+        <!-- Inner Cavity -->
+        <polygon points="0,-90 112,-34 0,24 -112,-34" fill="#080e1a" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 4"/>
+        <!-- Semi-Folded Hinged Lid -->
+        <polygon points="-112,-34 0,-90 48,-154 -64,-98" fill="#334155" fill-opacity="0.92" stroke="#34d399" stroke-width="2.8" stroke-linejoin="round"/>
+        <!-- Lid Tuck Flap -->
+        <polygon points="-64,-98 48,-154 78,-146 -34,-90" fill="#10b981" fill-opacity="0.28" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round"/>
+        <!-- Side Dust Flap -->
+        <polygon points="0,-90 112,-34 128,-74 16,-130" fill="#1e293b" fill-opacity="0.75" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round"/>
+        <!-- Center Fold Axis -->
+        <line x1="0" y1="24" x2="0" y2="106" stroke="#fbbf24" stroke-width="2.8"/>
+      </g>
+
+      <!-- Fold Slider UI Mock -->
+      <g transform="translate(24, 296)">
+        <rect width="470" height="42" rx="10" fill="#111c32" stroke="#334155" stroke-width="1.2"/>
+        <text x="16" y="26" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="13" font-weight="700">FOLD 0° → 90°</text>
+        <rect x="148" y="18" width="226" height="6" rx="3" fill="#1e293b"/>
+        <rect x="148" y="18" width="164" height="6" rx="3" fill="#10b981"/>
+        <circle cx="312" cy="21" r="8" fill="#34d399" stroke="#080e1a" stroke-width="2.5"/>
+        <text x="454" y="26" text-anchor="end" fill="#fbbf24" font-family="ui-monospace,monospace" font-size="13" font-weight="800">72%</text>
+      </g>
+    </g>
+
+    <text x="26" y="454" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15" font-weight="600">
+      ✓ Verify proportions &amp; flap clearances in 3D before printing a single sheet
+    </text>
+  </g>
+
+  <!-- Bottom Feature Bar -->
+  <g transform="translate(52, 718)">
+    <rect width="1176" height="50" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+    <text x="588" y="31" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15.5" font-weight="700">
+      <tspan fill="#fbbf24">Parametric Dielines</tspan>
+      <tspan fill="#475569">   •   </tspan>
+      <tspan fill="#34d399">Live 3D Folding Preview</tspan>
+      <tspan fill="#475569">   •   </tspan>
+      <tspan fill="#22d3ee">A4 / A3 / US Letter / Tabloid 1:1 PDF</tspan>
+      <tspan fill="#475569">   •   </tspan>
+      <tspan fill="#f8fafc">Free Web / PWA (Stage 1)</tspan>
+    </text>
+  </g>
+</svg>
